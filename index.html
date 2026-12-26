@@ -2,13 +2,35 @@
 <html lang="el">
   <head>
     <meta charset="UTF-8" />
+    <meta name="google-site-verification" content="cE4ZDIx_DZV0cOD-iOKXIGiniRvqIOQNCiGxolsGly8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="referrer" content="no-referrer" />
     <meta name="theme-color" content="#123e39" />
-    <meta name="description" content="Οργανώστε το επόμενο ταξίδι σας, μαζί. Ιδιωτικές παρέες, ιδέες και προορισμοί." />
-    <title>Group Trip Planner · Το επόμενο ταξίδι, μαζί</title>
+    <title>Group Trip Planner · Οργάνωση ταξιδιού με φίλους</title>
+    <meta name="description" content="Οργανώστε μαζί το ταξίδι της παρέας. Μοιραστείτε ιδέες για προορισμούς, διαλέξτε δραστηριότητες και φτιάξτε το ημερήσιο πρόγραμμα σε ιδιωτική ομάδα." />
+    <link rel="canonical" href="https://inbacklog.github.io/group-trip-planner/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="el_GR" />
+    <meta property="og:site_name" content="Group Trip Planner" />
+    <meta property="og:url" content="https://inbacklog.github.io/group-trip-planner/" />
+    <meta property="og:title" content="Group Trip Planner · Οργάνωση ταξιδιού με φίλους" />
+    <meta property="og:description" content="Μοιραστείτε ιδέες, επιλέξτε δραστηριότητες και φτιάξτε μαζί το πρόγραμμα κάθε ημέρας του ταξιδιού σας." />
+    <meta name="twitter:card" content="summary" />
+    <script>
+      // Only the public landing page belongs in search, never trip or sign-in links.
+      if (location.search || location.hash.includes("=")) {
+        const robots = document.createElement("meta");
+        robots.name = "robots";
+        robots.content = "noindex";
+        document.head.append(robots);
+      }
+    </script>
   </head>
   <body>
+    <noscript>
+      <h1>Group Trip Planner · Οργάνωση ταξιδιού με φίλους</h1>
+      <p>Ενεργοποιήστε τη JavaScript για να συνδεθείτε, να προσκαλέσετε την παρέα σας και να σχεδιάσετε μαζί το ταξίδι σας.</p>
+    </noscript>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
