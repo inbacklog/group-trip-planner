@@ -1,0 +1,81 @@
+#coffeeBtn {
+  position: fixed;
+  z-index: 20;
+  right: max(12px, env(safe-area-inset-right));
+  bottom: calc(12px + env(safe-area-inset-bottom));
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  display: grid;
+  place-items: center;
+  background: var(--paper);
+  color: var(--green);
+  box-shadow: 0 3px 14px #153b2821;
+}
+#coffeeBtn:hover { background: var(--soft); }
+#supportCard {
+  position: fixed;
+  inset: auto max(12px, env(safe-area-inset-right)) calc(64px + env(safe-area-inset-bottom)) auto;
+  margin: 0;
+  padding: 0;
+  width: min(350px, 100vw - 24px);
+  max-height: calc(100dvh - 80px - env(safe-area-inset-bottom));
+  overflow: auto;
+  overscroll-behavior: contain;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: 0 14px 40px #18382d25;
+}
+#supportCard::backdrop { background: #19382c40; }
+#supportCard .support-body { padding: 14px; }
+#supportCard header, #supportCard button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+}
+#supportCard header { justify-content: space-between; }
+#supportCard h2 { font-size: 19px; margin: 0; }
+#supportCard p { margin: 6px 0 12px; font-size: 14px; line-height: 1.45; }
+#supportCard button {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  padding: 5px;
+  border-radius: 10px;
+  min-height: 42px;
+  font-size: 13px;
+  font-weight: 600;
+}
+#supportCard header button { width: 42px; }
+#supportCard .support-picker { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; }
+#supportCard [aria-pressed=true] { background: var(--green); color: white; }
+#supportCard section {
+  text-align: center;
+  margin-top: 12px;
+  padding: 10px;
+  border-radius: 12px;
+  background: var(--soft);
+}
+#supportCard section p { font-size: 13px; margin: 0 0 9px; }
+#supportCard img { max-width: 100%; height: auto; image-rendering: pixelated; }
+#supportCard .support-address {
+  font: 13px/1.5 monospace;
+  margin: 8px 0;
+  user-select: all;
+  overflow-wrap: anywhere;
+}
+#supportCard .support-copy { width: 100%; }
+#supportCard [data-method=coffee] .support-address { font: 13px/1.5 "Segoe UI", sans-serif; }
+#supportCard [role=status]:not(:empty) { font-size: 13px; margin-top: 8px; }
+@media (max-width: 600px) {
+  #coffeeBtn {
+    position: static;
+    margin: 8px 14px calc(14px + env(safe-area-inset-bottom)) auto;
+  }
+}
+@media print {
+  #coffeeBtn, #supportCard { display: none; }
+}
