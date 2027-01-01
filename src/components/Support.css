@@ -61,6 +61,14 @@
 }
 #supportCard section p { font-size: 13px; margin: 0 0 9px; }
 #supportCard img { max-width: 100%; height: auto; image-rendering: pixelated; }
+#supportCard [data-method=coffee] img {
+  width: 174px;
+  padding: 16px;
+  background: white;
+  border-radius: 10px;
+  image-rendering: auto;
+}
+#supportCard [data-method=lightning] img { width: 184px; image-rendering: auto; }
 #supportCard .support-address {
   font: 13px/1.5 monospace;
   margin: 8px 0;
